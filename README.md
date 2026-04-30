@@ -84,3 +84,11 @@ Configure your Paystack dashboard to send charge events to:
 - Point uploads and catalog at cloud storage and a real database if you deploy to production.
 - Harden secrets, HTTPS, and cookie settings for your hosting environment.
 - Expand Paystack reconciliation and order email notifications as needed.
+
+<img width="1145" height="568" alt="Liked Products" src="https://github.com/user-attachments/assets/83ab8444-d864-4a18-aa91-2b93e0f212e1" />
+<img width="1157" height="618" alt="Home" src="https://github.com/user-attachments/assets/ca55a0ca-e66e-401b-aba6-b128a52457a8" />
+<img width="1201" height="467" alt="Cart" src="https://github.com/user-attachments/assets/c9258442-2a5d-424b-bee5-93846993cca5" />
+<img width="745" height="528" alt="Products" src="https://github.com/user-attachments/assets/f96a9741-701b-44fc-83a1-1f0488371541" />
+<img width="1176" height="420" alt="Orders" src="https://github.com/user-attachments/assets/503a9f85-12f1-49be-845d-ea1c034f8ca2" />
+<img width="1181" height="603" alt="Orders Pending" src="https://github.com/user-attachments/assets/729d0dca-f108-493b-be08-433d548ec14e" />
+<img width="1203" height="606" alt="New" src="https://github.com/user-attachments/assets/b84d822d-5ed4-4ee9-a7d8-a46c1b001453" />
